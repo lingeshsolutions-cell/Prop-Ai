@@ -1,3 +1,5 @@
+com\propai\backend\controller\HealthController.class
 com\propai\backend\BackendApplication.class
 com\propai\backend\RootController.class
+com\propai\backend\config\OpenApiConfig.class
 com\propai\backend\CustomErrorController.class
