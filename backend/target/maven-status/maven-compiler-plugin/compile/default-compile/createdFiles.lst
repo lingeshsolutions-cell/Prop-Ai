@@ -1,0 +1,3 @@
+com\propai\backend\BackendApplication.class
+com\propai\backend\RootController.class
+com\propai\backend\CustomErrorController.class
