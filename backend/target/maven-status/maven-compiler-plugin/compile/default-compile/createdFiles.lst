@@ -1,5 +1,14 @@
-com\propai\backend\controller\HealthController.class
+com\propai\backend\dto\response\PropertyResponse.class
 com\propai\backend\BackendApplication.class
 com\propai\backend\RootController.class
+com\propai\backend\repository\PropertyRepository.class
+com\propai\backend\dto\request\PropertyRequest.class
+com\propai\backend\service\PropertyService.class
 com\propai\backend\config\OpenApiConfig.class
+com\propai\backend\controller\PropertyController.class
+com\propai\backend\controller\HealthController.class
+com\propai\backend\dto\response\PropertyResponse$PropertyResponseBuilder.class
+com\propai\backend\service\impl\PropertyServiceImpl.class
 com\propai\backend\CustomErrorController.class
+com\propai\backend\entity\Property$PropertyBuilder.class
+com\propai\backend\entity\Property.class

@@ -1,5 +1,12 @@
 C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\BackendApplication.java
 C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\config\OpenApiConfig.java
 C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\controller\HealthController.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\controller\PropertyController.java
 C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\CustomErrorController.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\dto\request\PropertyRequest.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\dto\response\PropertyResponse.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\entity\Property.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\repository\PropertyRepository.java
 C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\RootController.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\service\impl\PropertyServiceImpl.java
+C:\Users\PC\OneDrive\Desktop\Git\Prop-Ai\backend\src\main\java\com\propai\backend\service\PropertyService.java
