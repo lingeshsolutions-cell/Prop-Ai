@@ -29,4 +29,23 @@ public class PropertyController {
     public PropertyResponse getById(@PathVariable Long id) {
         return propertyService.getPropertyById(id);
     }
+
+    @PutMapping("/{id}")
+    public PropertyResponse updateProperty(
+            @PathVariable Long id,
+            @Valid @RequestBody PropertyRequest request) {
+
+        return propertyService.updateProperty(id, request);
+
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> deleteProperty(
+            @PathVariable Long id) {
+
+        propertyService.deleteProperty(id);
+
+        return ResponseEntity.noContent().build();
+
+    }
 }

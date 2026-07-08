@@ -12,4 +12,8 @@ public interface PropertyService {
     List<PropertyResponse> getAllProperties();
 
     PropertyResponse getPropertyById(Long id);
+
+    PropertyResponse updateProperty(Long id, PropertyRequest request);
+
+    void deleteProperty(Long id);
 }

@@ -46,3 +46,24 @@ AI Service
 Repository
    │
 Database
+
+
+
+
+                        Internet
+                            │
+                            ▼
+                     React (Next.js)
+                            │
+                            ▼
+                     Spring Boot API
+                            │
+      ┌─────────────────────┼─────────────────────┐
+      ▼                     ▼                     ▼
+ Authentication       Property Service      Chat Service
+      │                     │                     │
+      ▼                     ▼                     ▼
+ PostgreSQL          PostgreSQL + pgvector    Gemini/OpenAI
+      │
+      ▼
+    Flyway

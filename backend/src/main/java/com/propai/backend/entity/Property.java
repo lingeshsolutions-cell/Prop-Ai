@@ -1,5 +1,7 @@
 package com.propai.backend.entity;
 
+import com.propai.backend.entity.enums.PropertyStatus;
+import com.propai.backend.entity.enums.PropertyType;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -23,13 +25,15 @@ public class Property {
 
     private String location;
 
-    private String type;
+    @Enumerated(EnumType.STRING)
+    private PropertyType type;
 
     private BigDecimal price;
 
     private Integer area;
 
-    private String status;
+    @Enumerated(EnumType.STRING)
+    private PropertyStatus status;
 
     @Column(length = 2000)
     private String description;
